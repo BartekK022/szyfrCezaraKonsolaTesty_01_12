@@ -4,6 +4,18 @@ import org.junit.jupiter.api.Test;
 import static org.junit.jupiter.api.Assertions.*;
 
 class SzyfrTest {
+    @Test
+    void testSzfrujPrzestawieniowoJezeliPusteSlowo() {
+        Assertions.assertEquals("", Szyfr.szyfrujPrzestawiajac(""));
+    }
+    @Test
+    void testSzyfrujPrzestawieniowoDlugoscParzysta() {
+        Assertions.assertEquals("badc", Szyfr.szyfrujPrzestawiajac("abcd"));
+    }
+    @Test
+    void testSzyfrujPrzestawieniowoDlugoscNieParzysta() {
+        Assertions.assertEquals("badce", Szyfr.szyfrujPrzestawiajac("abcde"));
+    }
 
     @Test
      void szyfrujCezaremJezeliPusteSlowo() {
@@ -23,10 +35,10 @@ class SzyfrTest {
     }
     @Test
     void testSzyfrujCezaremJezeliKluczWiekszyNizDlugoscAlfabetu() {
-        Assertions.assertEquals("abc", Szyfr.szyfrujCezarem("abc", 29));
+        Assertions.assertEquals("def", Szyfr.szyfrujCezarem("abc", 29));
     }
     @Test
     void testSzyfrujCezaremJezeliSpacja() {
-        Assertions.assertEquals("cd ef", Szyfr.szyfrujCezarem("def", 2));
+        Assertions.assertEquals("cd ef", Szyfr.szyfrujCezarem("ab cd", 2));
     }
 }
