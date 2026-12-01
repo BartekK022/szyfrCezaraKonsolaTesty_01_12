@@ -4,8 +4,14 @@ import org.junit.jupiter.api.Test;
 import static org.junit.jupiter.api.Assertions.*;
 
 class SzyfrTest {
+
     @Test
-    void testSzfrujPrzestawieniowoJezeliPusteSlowo() {
+    void testSzyfrujKwadratemJezeliPusteSlowo() {
+        Assertions.assertEquals("", Szyfr.szyfrujKwadratem(""));
+    }
+
+    @Test
+    void testSzyfrujPrzestawieniowoJezeliPusteSlowo() {
         Assertions.assertEquals("", Szyfr.szyfrujPrzestawiajac(""));
     }
     @Test
