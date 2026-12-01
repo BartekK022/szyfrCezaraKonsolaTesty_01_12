@@ -1,0 +1,32 @@
+import org.junit.jupiter.api.Assertions;
+import org.junit.jupiter.api.Test;
+
+import static org.junit.jupiter.api.Assertions.*;
+
+class SzyfrTest {
+
+    @Test
+     void szyfrujCezaremJezeliPusteSlowo() {
+        Assertions.assertEquals("", Szyfr.szyfrujCezarem("", 232));
+    }
+    @Test
+    void testSzyfrujCezaremJezeliDanePodstawoweKluczKrotszyOdAlfabetu() {
+        Assertions.assertEquals("def", Szyfr.szyfrujCezarem("abc", 3));
+    }
+    @Test
+    void testSzyfrujCezaremJezeliZawijanie() {
+        Assertions.assertEquals("abc", Szyfr.szyfrujCezarem("xyz", 3));
+    }
+    @Test
+    void testSzyfrujCezaremJezeliOdszyfrowanie() {
+        Assertions.assertEquals("abc", Szyfr.szyfrujCezarem("def", -3));
+    }
+    @Test
+    void testSzyfrujCezaremJezeliKluczWiekszyNizDlugoscAlfabetu() {
+        Assertions.assertEquals("abc", Szyfr.szyfrujCezarem("abc", 29));
+    }
+    @Test
+    void testSzyfrujCezaremJezeliSpacja() {
+        Assertions.assertEquals("cd ef", Szyfr.szyfrujCezarem("def", 2));
+    }
+}
