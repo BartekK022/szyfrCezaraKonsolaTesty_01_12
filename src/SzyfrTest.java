@@ -11,7 +11,21 @@ class SzyfrTest {
 //    }
 
     @Test
+    void testSzyfrujGaDeRyPoLuKiJezeliPusteSlowo() {
+        Assertions.assertEquals("", Szyfr.szyfrujGaDeRyPoLuKi(""));
+    }
+    @Test
+    void testSzyfrujGaDeRyPoLuKiParyLiter() {
+        Assertions.assertEquals("ag", Szyfr.szyfrujGaDeRyPoLuKi("ga"));
+        Assertions.assertEquals("ed", Szyfr.szyfrujGaDeRyPoLuKi("de"));
+        Assertions.assertEquals("yr", Szyfr.szyfrujGaDeRyPoLuKi("ry"));
+        Assertions.assertEquals("op", Szyfr.szyfrujGaDeRyPoLuKi("po"));
+        Assertions.assertEquals("ul", Szyfr.szyfrujGaDeRyPoLuKi("lu"));
+        Assertions.assertEquals("ik", Szyfr.szyfrujGaDeRyPoLuKi("ki"));
+    }
+    @Test
     void testSzyfrujPrzestawieniowoJezeliPusteSlowo() {
+
         Assertions.assertEquals("", Szyfr.szyfrujPrzestawiajac(""));
     }
     @Test
@@ -24,7 +38,7 @@ class SzyfrTest {
     }
 
     @Test
-     void szyfrujCezaremJezeliPusteSlowo() {
+     void testSzyfrujCezaremJezeliPusteSlowo() {
         Assertions.assertEquals("", Szyfr.szyfrujCezarem("", 232));
     }
     @Test
