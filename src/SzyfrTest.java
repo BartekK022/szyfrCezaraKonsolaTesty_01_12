@@ -5,23 +5,29 @@ import static org.junit.jupiter.api.Assertions.*;
 
 class SzyfrTest {
 
-//    @Test
-//    void testSzyfrujKwadratemJezeliPusteSlowo() {
-//        Assertions.assertEquals("", Szyfr.szyfrujKwadratem(""));
-//    }
-
     @Test
-    void testSzyfrujGaDeRyPoLuKiJezeliPusteSlowo() {
-        Assertions.assertEquals("", Szyfr.szyfrujGaDeRyPoLuKi(""));
+    void testSzyfrujKwadratemJezeliPusteSlowo() {
+        Assertions.assertEquals("", Szyfr.szyfrujKwadratem(""));
     }
     @Test
-    void testSzyfrujGaDeRyPoLuKiParyLiter() {
-        Assertions.assertEquals("ag", Szyfr.szyfrujGaDeRyPoLuKi("ga"));
-        Assertions.assertEquals("ed", Szyfr.szyfrujGaDeRyPoLuKi("de"));
-        Assertions.assertEquals("yr", Szyfr.szyfrujGaDeRyPoLuKi("ry"));
-        Assertions.assertEquals("op", Szyfr.szyfrujGaDeRyPoLuKi("po"));
-        Assertions.assertEquals("ul", Szyfr.szyfrujGaDeRyPoLuKi("lu"));
-        Assertions.assertEquals("ik", Szyfr.szyfrujGaDeRyPoLuKi("ki"));
+    void testSzyfrujKwadratemJezeliPelnyKwadrat() {
+        Assertions.assertEquals("ltoa", Szyfr.szyfrujKwadratem("lota"));
+    }
+//    @Test
+//    void testSzyfrujKwadratemJezeliPusteMiejsca() {
+//        Assertions.assertEquals("pgmrr_oa_", Szyfr.szyfrujKwadratem("programista"));
+//    }
+    @Test
+    void testSzyfrujGaDeRyPoLuKiJezeliPusteSlowo() {
+        Assertions.assertEquals("", Szyfr.szyfrujGaDeRyPoLuKi("", "gaderypoluki"));
+    }
+    @Test
+    void testSzyfrujGaDeRyPoLuKi() {
+        Assertions.assertEquals("mbtb", Szyfr.szyfrujGaDeRyPoLuKi("mata", "abcd"));
+    }
+    @Test
+    void testSzyfrujGaDeRyPoLuKiJezeliNieMaLiterZKlucza() {
+        Assertions.assertEquals("tratata", Szyfr.szyfrujGaDeRyPoLuKi("tratata", "xyz"));
     }
     @Test
     void testSzyfrujPrzestawieniowoJezeliPusteSlowo() {
