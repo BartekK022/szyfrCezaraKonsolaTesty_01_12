@@ -13,10 +13,6 @@ class SzyfrTest {
     void testSzyfrujKwadratemJezeliPelnyKwadrat() {
         Assertions.assertEquals("ltoa", Szyfr.szyfrujKwadratem("lota"));
     }
-//    @Test
-//    void testSzyfrujKwadratemJezeliPusteMiejsca() {
-//        Assertions.assertEquals("pgmrr_oa_", Szyfr.szyfrujKwadratem("programista"));
-//    }
     @Test
     void testSzyfrujGaDeRyPoLuKiJezeliPusteSlowo() {
         Assertions.assertEquals("", Szyfr.szyfrujGaDeRyPoLuKi("", "gaderypoluki"));
