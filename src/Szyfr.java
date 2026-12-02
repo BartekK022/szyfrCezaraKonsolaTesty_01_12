@@ -1,13 +1,17 @@
 public class Szyfr {
 
-    public static String szyfrujKwadratem(String slowo) {
+//    public static String szyfrujKwadratem(String slowo) {
+//        String zaszyfrowane = "";
+//        //szyfrowannie kwadratem, np. slowo lota,  sie dzieli na dwie czesci, czyli
+//        //lo na górze i ta na dole i sie odczytuje je: ltoa. A słowo program sie dzieli
+//        //na pro|gra|m__ i sie odczytuje: pgmrr_oa_
+//        return zaszyfrowane;
+//    }
+
+    public static String szyfrujGaderypoluki(String slowo) {
         String zaszyfrowane = "";
-        //szyfrowannie kwadratem, np. slowo lota,  sie dzieli na dwie czesci, czyli
-        //lo na górze i ta na dole i sie odczytuje je: ltoa. A słowo program sie dzieli
-        //na pro|gra|m__ i sie odczytuje: pgmrr_oa_
         return zaszyfrowane;
     }
-
     public static String szyfrujPrzestawiajac(String slowo) {
         String zaszyfrowane = "";
         for(int i = 0; i < slowo.length()-1; i = i + 2) {
